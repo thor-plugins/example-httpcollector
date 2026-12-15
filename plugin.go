@@ -10,7 +10,7 @@ import (
 	"github.com/NextronSystems/thor-plugin"
 )
 
-const sampleServerUrl = "http://localhost:8084/upload"
+const sampleServerUrl = "http://localhost:8080/upload"
 
 func Init(config thor.Configuration, logger thor.Logger, actions thor.RegisterActions) {
 	actions.AddPostProcessingHook(uploadSample)
