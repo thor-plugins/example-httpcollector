@@ -1,4 +1,4 @@
-module github.com/thor-plugin/httpcollector
+module github.com/thor-plugins/httpcollector
 
 go 1.24.2
 
